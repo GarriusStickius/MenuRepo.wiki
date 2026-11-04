@@ -1,4 +1,5 @@
 UPLOAD 1: To start the menu I have made the basic feature of switching between the holding menu and the Main menu using a simple AnyKey script that would then change scene. I was initially going to use the player input system as I could not find a way to get this done but after even more research it was only a small line of code rather then these large strings people proposed on various sites.
 
 <img width="517" height="375" alt="image" src="https://github.com/user-attachments/assets/e5e7c589-fa5b-4b48-bd3c-1dce3bb613b8" />
+
 UPLOAD 2: Applied functions to the menu buttons allowing Players to reach the settings menu as well as return to the press to start menu with the quit button. Fixed an issue with the buttons on the main menu where the raycasting of the logo icon and background would block button usage, Suspected to have something to do with the resizing off the prefab.
