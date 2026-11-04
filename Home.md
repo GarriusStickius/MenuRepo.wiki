@@ -12,4 +12,8 @@ This was a fairly rinse and repeat sequence filled mostly by testing. The image 
 
 
 
-UPLOAD 3: I focused on making the graphics settings ready to be plugged into a real games graphics. Me and a peer went through how to save a json, this was far out of my expertise so i spent more time focusing on learning as we went.
+UPLOAD 3: Once all the menu buttons were linked up I focused on making the graphics settings ready to be plugged into a real games graphics. Me and a peer went through how to save a json, this was far out of my expertise so I spent more time focusing on learning as we went, admittedly I will need to study the code further to deepen my understanding. The image bellow shows the start of the code making and logging the Json file's location and allocating it for rewriting to save preferences as variables and their values. the next half is the main code that does the rewriting to edit the preference to the desired value.
+<img width="518" height="1021" alt="code 4" src="https://github.com/user-attachments/assets/c015095b-a297-43b4-858f-3793eb78dfce" />
+<img width="586" height="1042" alt="Code 5" src="https://github.com/user-attachments/assets/726a2689-900b-44bd-9fc0-af3254a5e57b" />
+
+The extras I would have added would have been a change to this code to make it only save after a save button has been hit by the player and to use the overall quality to overwrite the values of each setting and also added another called "Custom" which would be activated when the player changed from a preset set to match their desires of quality and customise their own experience.
