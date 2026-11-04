@@ -6,8 +6,9 @@ UPLOAD 2: Next was to add new scenes for the other menus, so I added a new scene
 
 Upload 3
 This was a fairly rinse and repeat sequence filled mostly by testing. The image below shows the base skeleton code I would change to fit the pages, by altering the name and scene number to corelate as they were in the scene building menu. On later review I realised I should have just made one large script mixing all of them with each function to their scenes as well as the quit application button and both "Yes" "No" variations and will be sure to keep this in mind for future projects.
+<img width="350" height="197" alt="Code3" src="https://github.com/user-attachments/assets/7b83a34a-1ae5-406d-85ce-2bdd3555cd9a" />
 
-<img width="373" height="307" alt="Code2" src="https://github.com/user-attachments/assets/910d4366-be38-4e7c-be42-15914768fe98" />
+<img width="373" height="307" alt="Code2" src="https://github.com/user-attachments/assets/910d4366-be38-4e7c-be42-15914768fe98" /> 
 
 
 
